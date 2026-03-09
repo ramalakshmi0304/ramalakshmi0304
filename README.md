@@ -52,22 +52,11 @@
 
 ---
 
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yourusername&layout=compact)
-
----
-
 ## 📫 Connect With Me
 
- GitHub: https://github.com/ramalakshmi0304
-- LinkedIn: www.linkedin.com/in/rama-lakshmi-31ab19a8
+- GitHub: https://github.com/yourusername
+- LinkedIn: https://linkedin.com/in/yourprofile
 
 ---
 
 ⭐ **Always learning and building new projects!**
-
-## 📫 Connect with Me
-
