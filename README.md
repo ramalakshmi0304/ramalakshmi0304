@@ -59,5 +59,6 @@
 
 ---
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=ramalakshmi0304](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com/?user=DenverCoder1)](https://git.io/streak-stats)
+
 ⭐ **Always learning and building new projects!**
